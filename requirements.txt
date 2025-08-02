@@ -1,9 +1,7 @@
-requirements:
-
+streamlit
 pandas
 numpy
+scikit-learn
 matplotlib
 seaborn
-scikit-learn
 joblib
-streamlit
